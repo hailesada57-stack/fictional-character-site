@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Fictional Character Profile</title>
+</head>
+<body>
+  <!-- Main Heading -->
+  <h1>Arion the Flamekeeper</h1>
+
+  <!-- Intro Paragraph -->
+  <p>
+    Arion is a legendary guardian who wanders the ancient cities, carrying the eternal flame of resilience.
+    His story is whispered across generations as a symbol of hope and defiance.
+  </p>
+
+  <!-- Image -->
+  <img src="arion.jpg" alt="Arion the Flamekeeper" width="300">
+
+  <!-- Biography Section -->
+  <h2>Biography</h2>
+  <p>
+    Born in the ruins of a forgotten empire, Arion rose from hardship to become a mythic protector.
+    He values agency, care, and autonomy above all else.
+  </p>
+
+  <!-- Abilities Section -->
+  <h2>Abilities</h2>
+  <ul>
+    <li>Master of fire rituals</li>
+    <li>Strategic tactician in battle</li>
+    <li>Poetic storyteller and mythmaker</li>
+  </ul>
+
+  <!-- Allies Section -->
+  <h2>Allies</h2>
+  <ol>
+    <li>Liora the Skyweaver</li>
+    <li>Kael the Shadowblade</li>
+    <li>Seris the Dreambinder</li>
+  </ol>
+
+  <!-- Closing Paragraph -->
+  <p>
+    Arion’s journey reminds us that doubt can be a spark of autonomy, and care a shield against rupture.
+  </p>
+</body>
+</html>
